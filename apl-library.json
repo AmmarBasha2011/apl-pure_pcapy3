@@ -1,20 +1,20 @@
 {
-  "name": "pure_pcapy3",
-  "package": "pure-pcapy3",
-  "version": "1.0.0",
-  "title": "مكتبة pure_pcapy3 — مكتبة pure_pcapy للغة APL للغة APL",
-  "description": "مكتبة pure_pcapy للغة APL. كلمات عربية للغة APL تلف حزمة pure_pcapy.",
-  "entry": "pure_pcapy3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pure-pcapy3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pure_pcapy3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pure_pcapy3"
+ "name": "pure_pcapy3",
+ "package": "pure-pcapy3",
+ "version": "1.0.0",
+ "title": "مكتبة pure_pcapy3 للغة APL",
+ "description": "مكتبة pure_pcapy للغة APL. كلمات عربية للغة APL تلف حزمة pure_pcapy.",
+ "entry": "pure_pcapy3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pure-pcapy3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pure_pcapy3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pure_pcapy3"
 }
